@@ -3,10 +3,10 @@ main:
     authors: <strong>Haemin Kim</strong>, Junghyun Nam, Seokhyeon Hong, Vanessa Tan, Junyong Noh
     conference_short: TOG
     conference: ACM Transaction on Graphics<strong>(TOG), Volume 45, Issue 6, 2026</strong>
-    # pdf: https://dl.acm.org/doi/10.1145/3842516
+    pdf: https://dl.acm.org/doi/10.1145/3842516
     # bibtex: https://bib.yliu.me/MICCAI23.txt
     page: https://haem-k.github.io/nms/
-    code: https://github.com/haem-k/neural-motion-stitching
+    # code: https://github.com/haem-k/neural-motion-stitching
     image: ./assets/img/nms_rep.jpg
     notes: SIGGRAPH Asia 2026 Honorable Mention
 
