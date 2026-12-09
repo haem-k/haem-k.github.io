@@ -1,5 +1,6 @@
 ## Honors
 
+- **2026** — Technical Papers Honorable Mention, SIGGRAPH Asia 2026
 - **2019** — First Place in Ewha Engineering Capstone Design Contest, Ewha Womans University
 - **2019** — Women Techmakers Scholarship APAC, Google
 
